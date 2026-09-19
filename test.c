@@ -1,15 +1,16 @@
-#include "./util.h"
-#include <assert.h>
+#include <standardloop/testing.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
+#include "./util.h"
+
 int main(void)
 {
-    printf("starting tests\n");
+    TestingInit();
     TestExplode();
     TestEnv();
     TestStringHelpers();
-    printf("done!\n");
+    TestingTearDown();
     return 0;
 }

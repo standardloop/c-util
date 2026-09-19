@@ -58,25 +58,24 @@ Takes an input string and returns a new string with quotes around it.
 
 needs to be reorganized
 
-## Running
+## Available Tasks
 
-This repo uses [task](https://github.com/go-task/task).
-
-Please run the default `task` to see all the avaiable `tasks`
+<!-- TASKS_START -->
 
 ```sh
-$ task
 task: Available tasks for this project:
-* default:                   Show all avaiable tasks.
-* test:                      Build and Run the test program.
-* release:build:             Build the dylib.
-* remote:download:           Download the released dylib from the GitHub release.
-* remote:move:               Move the dylib and header file into paths for other programs to access.
-* test:build:                Build the test program.
-* test:build-sanitize:       Build the test with address sanitizer on.
-* test:leaks:                Run macOS leaks on the test program.
-* test:run:                  Run the test program.
+* default
+* release
+* test
+* test:build-sanitize
+* test:build
+* test:run
+* clean
+* fmt
+* docs
 ```
+
+<!-- TASKS_END -->
 
 ## Docs
 
