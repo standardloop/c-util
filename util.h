@@ -59,9 +59,9 @@ extern void CopyStringServer(char *, char *, size_t, size_t, bool);
 
 extern char *Int64ToString(int64_t);
 
-extern char *QuickAllocatedString(char *);
 extern void PrintSpaces(int);
 extern void PrintBuffer(char *, size_t, bool);
+
 /// @endcond
 // ————————— TEMP END —————————
 

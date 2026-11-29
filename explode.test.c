@@ -16,6 +16,7 @@ static void testEveryoneExplodeNow()
     TestCaseVerify(true, "", strcmp(test->strings[3], "fox") == 0);
     FreeStringArr(test);
 }
+
 static void testEveryoneExplodeNowHandleQuotes()
 {
     StringArr *test = EveryoneExplodeNowHandleQuotes(

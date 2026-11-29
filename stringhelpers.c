@@ -34,25 +34,6 @@ extern size_t NumCharInString(const char *input_str, char checker)
     return count;
 }
 
-// I made this function before I knew about strdup
-// I want to deprecate this in favor of that
-extern char *QuickAllocatedString(char *copy)
-{
-    if (copy == NULL)
-    {
-        return NULL;
-    }
-    size_t true_len = strlen(copy) + 1;
-    char *allocated_string = malloc(sizeof(char) * true_len);
-    if (allocated_string == NULL)
-    {
-        return NULL;
-    }
-
-    strcpy(allocated_string, copy);
-    return allocated_string;
-}
-
 extern void StringToLower(char *s)
 {
     for (; *s; ++s)
@@ -60,6 +41,7 @@ extern void StringToLower(char *s)
         *s = tolower(*s);
     }
 }
+
 extern void StringToUpper(char *s)
 {
     for (; *s; ++s)

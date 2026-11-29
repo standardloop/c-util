@@ -1,3 +1,4 @@
+#include <_string.h>
 #include <standardloop/testing.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -23,14 +24,14 @@ static void testNumCharInString()
 
 static void testStringToLower()
 {
-    char *test = QuickAllocatedString("HI");
+    char *test = strdup("HI");
     StringToLower(test);
     TestCaseVerify(true, "", strcmp("hi", test) == 0);
 }
 
 static void testStringToUpper()
 {
-    char *test = QuickAllocatedString("hi");
+    char *test = strdup("hi");
     StringToUpper(test);
     TestCaseVerify(true, "", strcmp("HI", test) == 0);
     free(test);
