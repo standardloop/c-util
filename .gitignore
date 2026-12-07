@@ -62,3 +62,4 @@ lab
 tmp
 test
 doxygen/
+compile_commands.json
